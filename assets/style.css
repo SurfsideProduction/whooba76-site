@@ -23,6 +23,8 @@ h1{font-size:clamp(2.8rem,9vw,5.6rem);line-height:1;margin:0 0 14px;color:#ffe2a
 .btn{display:inline-block;padding:15px 24px;border-radius:15px;background:var(--senf);color:var(--tinte);font-weight:800;text-decoration:none;transition:transform .15s,box-shadow .15s;box-shadow:0 6px 0 #8a6a22}
 .btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #8a6a22}
 .btn.alt{background:var(--creme);box-shadow:0 6px 0 #9a8a68}
+.sb{display:inline-block;transition:transform .15s}.sb:hover{transform:translateY(-2px)}.sb img{height:60px;width:auto}
+.btns{align-items:center}
 .stripes{height:22px;background:linear-gradient(#e8833a 0 33%,#d9a441 33% 66%,#f1e3c6 66%)}
 section{padding:70px 0}
 .story{text-align:center}.story .big{font-size:clamp(1.8rem,5vw,3rem);line-height:1.15;color:#ffe2a6;font-weight:800;margin:0 auto 26px;max-width:18ch}
