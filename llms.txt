@@ -1,0 +1,51 @@
+# Whooba76
+
+> Clock radio app with a 1970s retro look for iPhone, iPad and Android: internet radio, an alarm that slowly gets louder, sleep timer, night clock. Free, no subscription, no ads.
+
+## Facts
+
+- What it is: A clock radio app with a 1970s retro look: clock, alarm, internet radio and sleep timer in a wooden case with glowing digits.
+- Devices: iPhone and iPad (iOS/iPadOS 26 or later), Android phones and tablets (Android 7.0 or later).
+- Price: Free, with worldwide station search and one station slot. A one-time in-app purchase (about USD 2) unlocks 20 station slots. No subscription, no ads.
+- Alarm: Wakes you with an internet radio station that starts quietly and slowly gets louder. Three wake-up levels (Gentle, Normal, Reliable), weekdays, snooze after 9 minutes.
+- Radio: Worldwide station search by genre, country or name, using the open directory radio-browser.info. The app ships with no stations of its own.
+- Display: LED digits or flip numbers in red, orange or mustard, 12- or 24-hour format, night mode with a dimmed clock, portrait and landscape.
+- Look: Three wear levels: Mint, Well-loved, Flea Market.
+- Languages: English and German.
+- Publisher: baelli-innovations, Switzerland.
+
+## Get the app
+
+- [App Store (iPhone, iPad)](https://apps.apple.com/app/whooba76-retro-clock-radio/id6820155520)
+- [Google Play (Android)](https://play.google.com/store/apps/details?id=com.baelli.whooba76)
+- [Smart link that opens the right store](https://whooba76.com/app/)
+
+## Pages
+
+- [English](https://whooba76.com/en/)
+- [Deutsch](https://whooba76.com/)
+- [Support](https://baelli.com/whooba76-support.html)
+- [Privacy](https://baelli.com/whooba76-datenschutz.html)
+
+## FAQ
+
+### Is there a 70s-style retro clock radio app for iPhone and Android?
+
+Yes. Whooba76 is a 1970s-style clock radio app for iPhone, iPad and Android. It shows the time as LED digits or flip numbers and wakes you with internet radio.
+
+### How much does Whooba76 cost?
+
+The app is free. Worldwide station search and one station slot are included. If you want to save more stations, a one-time purchase of about USD 2 unlocks 20 station slots. There is no subscription and there are no ads.
+
+### Which radio stations can I listen to?
+
+Any internet radio station listed in the open directory radio-browser.info. You search by genre, country or station name. The radio needs an internet connection.
+
+### Do I need an account?
+
+No. Whooba76 works without an account or sign-up.
+
+### Does the alarm ring when the app is closed?
+
+On iPhone the alarm works best when the app stays open and the iPhone is on the charger. On Android the app must be allowed to run in the background (battery optimisation off). If you need to rely on being woken, also set your phone's regular alarm.
+
