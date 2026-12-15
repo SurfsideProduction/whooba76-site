@@ -56,3 +56,14 @@ h2{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.1;color:#ffe2a6;margin:0 0 1
 footer{background:#120c08;padding:30px 0 44px;font-size:.92rem;opacity:.9}footer a{margin-right:18px}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.hero::before,.colon{animation:none}.rv{opacity:1;transform:none;transition:none}}
+
+/* KI-/Fakten-Ergänzung 15.12.2026 */
+.facts{max-width:46em;margin:0 auto;display:grid;grid-template-columns:9.5em 1fr;gap:0;border:2px solid #6b4a30;border-radius:20px;background:#1a0f08aa;overflow:hidden}
+.facts dt,.facts dd{margin:0;padding:13px 18px;border-top:1px solid #6b4a3088}
+.facts dt:first-of-type,.facts dt:first-of-type+dd{border-top:0}
+.facts dt{font-weight:800;color:var(--senf)}
+.faq{max-width:46em;margin:0 auto}
+.faq details{border:2px solid #6b4a30;border-radius:14px;background:#1a0f08aa;margin:0 0 10px;padding:0 18px}
+.faq summary{cursor:pointer;font-weight:800;padding:14px 0;color:#ffe2a6}
+.faq details p{margin:0 0 16px}
+@media(max-width:560px){.facts{grid-template-columns:1fr}.facts dd{border-top:0;padding-top:0}}
