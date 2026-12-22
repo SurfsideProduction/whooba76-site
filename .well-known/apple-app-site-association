@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["44ADCDS4MU.com.baelli.whooba76"],
+        "components": [
+          { "/": "/app", "comment": "App-Link und Sender-Vorschlag" },
+          { "/": "/app/*", "comment": "App-Link und Sender-Vorschlag" }
+        ]
+      }
+    ]
+  }
+}
