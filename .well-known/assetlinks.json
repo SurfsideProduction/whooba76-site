@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.baelli.whooba76",
+      "sha256_cert_fingerprints":
+        ["51:7E:E3:D7:73:FF:FB:72:C9:7E:CD:00:1F:E0:35:CE:D2:9F:57:7E:14:BB:18:68:44:6F:0C:EE:18:29:A7:4A"]
+    }
+  }
+]
