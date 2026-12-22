@@ -23,6 +23,8 @@
 .taste.a{background:linear-gradient(#f09a55,#de7a30);--kante:#8a4a1c}
 .taste.b{background:linear-gradient(#e6b85c,#cf9a38);--kante:#8a6420}
 .taste.c{background:linear-gradient(#f6ead0,#e2d2ad);--kante:#9c8656}
+a.taste{text-decoration:none;cursor:pointer}a.taste:active{transform:translateY(4px);box-shadow:0 2px 0 var(--kante),0 8px 14px #0009,inset 0 1px 0 #fff6}
+.taste .pfeil{margin-left:auto;font:800 2rem/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;opacity:.7}
 .taste small{display:block;font-weight:600;font-size:.92rem;line-height:1.3;opacity:.85;margin-top:3px}
 .taste .gross{font-size:1.25rem}
 .taste .nr{flex:none;width:1.5em;font:800 1.7rem/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-align:center;opacity:.8}
@@ -46,8 +48,8 @@
 </div></div>
 <p class="satz" id="satz"></p>
 <div class="tasten">
- <div class="taste a" id="t1"><span class="nr" id="n1">1</span><span><span id="s1"></span><small id="s1b"></small></span></div>
- <div class="laden"><a id="b_ios" href="https://apps.apple.com/ch/app/whooba76-retro-clock-radio/id6820155520"><img alt="App Store"></a><a id="b_gp" href="https://play.google.com/store/apps/details?id=com.baelli.whooba76"><img alt="Google Play"></a></div>
+ <a class="taste a" id="t1"><span class="nr" id="n1">1</span><span><span id="s1"></span><small id="s1b"></small></span><span class="pfeil" id="pf">›</span></a>
+ <div class="laden" id="laden"><a id="b_ios" href="https://apps.apple.com/ch/app/whooba76-retro-clock-radio/id6820155520"><img alt="App Store"></a><a id="b_gp" href="https://play.google.com/store/apps/details?id=com.baelli.whooba76"><img alt="Google Play"></a></div>
  <div class="taste b" id="t2"><span class="nr">2</span><span id="s2"></span></div>
 </div>
 <p class="spruch" id="spruch"></p>
@@ -78,11 +80,12 @@ if(/^https?:\/\/[^\s\/]+/i.test(u)){
   el("bild").src="/assets/s_"+l+"_wach.jpg";
   if(ios||android){
     t("s1",de?"App gratis laden":"Get the app for free");el("s1").className="gross";
-    t("s1b",de?"Speichere deine Lieblingsradios in einer App.":"Save your favorite radio stations in one app.");
+    /* Die Taste selbst führt in den passenden Store (Entscheid Mege 22.12.2026); die Store-Logos gibt es nur noch am Computer */
+    t("s1b",(ios?(de?"Im App Store. ":"On the App Store. "):(de?"Bei Google Play. ":"On Google Play. "))+(de?"Speichere deine Lieblingsradios in einer App.":"Save your favorite radio stations in one app."));
+    el("t1").href=ios?"https://apps.apple.com/ch/app/whooba76-retro-clock-radio/id6820155520":"https://play.google.com/store/apps/details?id=com.baelli.whooba76";el("laden").style.display="none";
     t("s2",de?"Zur\u00fcck zur Nachricht und den Link nochmals antippen. Der empfohlene Sender landet in deiner App.":"Go back to the message and tap the link again. The suggested station lands in your app.");
-    el(ios?"b_gp":"b_ios").style.display="none";
   }else{
-    el("t1").className="taste c";el("n1").style.display="none";
+    el("t1").className="taste c";el("n1").style.display="none";el("pf").style.display="none";
     t("s1",de?"\u00d6ffne den Link auf deinem iPhone oder Android-Handy.":"Open this link on your iPhone or Android phone.");
     el("t2").style.display="none";
   }
